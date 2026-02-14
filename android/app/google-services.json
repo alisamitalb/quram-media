@@ -1,0 +1,119 @@
+{
+  "project_info": {
+    "project_number": "399567226299",
+    "firebase_url": "https://line-638d7-default-rtdb.firebaseio.com",
+    "project_id": "line-638d7",
+    "storage_bucket": "line-638d7.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:399567226299:android:0cbf794bae78a36744f09e",
+        "android_client_info": {
+          "package_name": "com.chat.a"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "399567226299-l9hcfq0l7egd48k9pk4t5cu1ej9708r7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqnRL68vLfi5UuIfLkAhKOqLGKTogfqzg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "399567226299-hg0jvgecth1ec56njgj2bmt964mguja0.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "399567226299-24j98pkj26dnpjbtdbp3arufhak418p8.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.aline.alines"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:399567226299:android:31d07e47ddcc27c744f09e",
+        "android_client_info": {
+          "package_name": "com.quranvideo.mean"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "399567226299-l9hcfq0l7egd48k9pk4t5cu1ej9708r7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqnRL68vLfi5UuIfLkAhKOqLGKTogfqzg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "399567226299-hg0jvgecth1ec56njgj2bmt964mguja0.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "399567226299-24j98pkj26dnpjbtdbp3arufhak418p8.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.aline.alines"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:399567226299:android:34ba09f2a330681544f09e",
+        "android_client_info": {
+          "package_name": "com.spring.round"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "399567226299-l9hcfq0l7egd48k9pk4t5cu1ej9708r7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqnRL68vLfi5UuIfLkAhKOqLGKTogfqzg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "399567226299-hg0jvgecth1ec56njgj2bmt964mguja0.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "399567226299-24j98pkj26dnpjbtdbp3arufhak418p8.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.aline.alines"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
